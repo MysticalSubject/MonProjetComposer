@@ -1,0 +1,13 @@
+{
+    "name": "mflor/mon-projet-composer",
+    "authors": [
+        {
+            "name": "Matteo FLORE"
+        }
+    ],
+    "require": {
+        "guzzlehttp/guzzle": "^7.10",
+        "twig/twig": "^3.21",
+        "monolog/monolog": "^3.9"
+    }
+}
